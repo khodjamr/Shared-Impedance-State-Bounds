@@ -1,0 +1,99 @@
+
+VERIFY: self_check.py
+PASS: exact Bernstein evaluation vs direct port solves on all nine chart orientations; direct compressed determinant vs exterior-power test.
+
+VERIFY: verify_55.py
+55-port array, sector integration at 1 degree spacing
+sector A witness percent 1.1315797875646214
+sector B witness percent 0.33973142668112066
+sector C witness percent 0.166956726781904
+sector D witness percent 0.06747478663881325
+Single published port row 55: A requires x outside [-150,80] ohms, B requires x strictly inside. One common state is impossible; two uniform witnesses meet the two floors.
+ chart (0, 0) [1, 0] 0
+ chart (0, 1) [8, 5] 6
+ chart (0, 2) [0, 1] 0
+ chart (1, 1) [4, 0] 2
+ chart (1, 2) [3, 3] 3
+ chart (2, 2) [0, 1] 0
+CERTIFIED K_C=K_D=2, K_shared=3: four-row upper bounds, excluding C or D respectively on [16, 10] leaves (grid step 1 deg).
+55-port array, sector integration at 2 degree spacing
+sector A witness percent 1.1318055674018903
+sector B witness percent 0.3397916978148945
+sector C witness percent 0.1669665193416485
+sector D witness percent 0.06745406816954128
+Single published port row 55: A requires x outside [-150,80] ohms, B requires x strictly inside. One common state is impossible; two uniform witnesses meet the two floors.
+ chart (0, 0) [1, 0] 0
+ chart (0, 1) [8, 5] 6
+ chart (0, 2) [0, 1] 0
+ chart (1, 1) [4, 0] 2
+ chart (1, 2) [3, 3] 3
+ chart (2, 2) [0, 1] 0
+CERTIFIED K_C=K_D=2, K_shared=3: four-row upper bounds, excluding C or D respectively on [16, 10] leaves (grid step 2 deg).
+
+VERIFY: verify_port_bound.py
+One-row tests: all real reactances pass all twenty separate necessary tests at 7.8% / 3.4%.
+Building nine-row restriction omitting CST port 11
+Building nine-row restriction omitting CST port 7
+ chart (0, 0) exclusions (A,B) [1, 0] depth 0
+ chart (0, 1) exclusions (A,B) [22, 0] depth 6
+ chart (0, 2) exclusions (A,B) [22, 0] depth 6
+ chart (1, 1) exclusions (A,B) [17, 6] depth 6
+ chart (1, 2) exclusions (A,B) [15, 1] depth 6
+ chart (2, 2) exclusions (A,B) [16, 0] depth 6
+CERTIFIED: even the nine-row Rayleigh upper bounds exclude a common binary alphabet at ['389/5000', '339/10000'] ; leaves [93, 7]
+
+VERIFY: verify_certificate.py all
+Starting native
+ witness percent: 8.00982539883788 ; exact integer Rayleigh ratio exceeds 781/10000
+ witness percent: 3.473179247712413 ; exact integer Rayleigh ratio exceeds 341/10000
+ uniform exclusions, mode A [1, 3, 3]
+ uniform exclusions, mode B [1, 3, 3]
+ chart pair | certified leaves excluding A or B | max binary-tree depth
+  (0, 0) [1, 0] 0
+  (0, 1) [22, 0] 6
+  (0, 2) [22, 0] 6
+  (1, 1) [16, 8] 6
+  (1, 2) [17, 0] 6
+  (2, 2) [30, 1] 6
+CERTIFIED native binary exclusion at ['37/500', '4/125'] total leaves [108, 9] and three-state witness at .078/.034.
+Starting four_degree
+ witness percent: 7.98803140559284 ; exact integer Rayleigh ratio exceeds 781/10000
+ witness percent: 3.468729214077684 ; exact integer Rayleigh ratio exceeds 341/10000
+ uniform exclusions, mode A [1, 3, 3]
+ uniform exclusions, mode B [1, 3, 3]
+ chart pair | certified leaves excluding A or B | max binary-tree depth
+  (0, 0) [1, 0] 0
+  (0, 1) [22, 0] 6
+  (0, 2) [22, 0] 6
+  (1, 1) [16, 8] 6
+  (1, 2) [17, 0] 6
+  (2, 2) [30, 1] 6
+CERTIFIED four_degree binary exclusion at ['37/500', '4/125'] total leaves [108, 9] and three-state witness at .078/.034.
+Starting header_scaled
+ witness percent: 8.575478116129194 ; exact integer Rayleigh ratio exceeds 781/10000
+ witness percent: 3.7227171952316387 ; exact integer Rayleigh ratio exceeds 341/10000
+ uniform exclusions, mode A [1, 3, 3]
+ uniform exclusions, mode B [1, 3, 3]
+ chart pair | certified leaves excluding A or B | max binary-tree depth
+  (0, 0) [1, 0] 0
+  (0, 1) [22, 0] 6
+  (0, 2) [22, 0] 6
+  (1, 1) [18, 9] 8
+  (1, 2) [17, 0] 6
+  (2, 2) [30, 1] 6
+CERTIFIED header_scaled binary exclusion at ['77/1000', '67/2000'] total leaves [110, 10] and three-state witness at .078/.034.
+
+VERIFY: verify_55_source.py
+All twelve supplied files match the upstream Git blobs.
+Z maximum component discrepancy (ohms): 4.959923750068872e-09
+Sector A maximum component discrepancy (ohms): 4.989458573372098e-09
+Sector B maximum component discrepancy (ohms): 4.925569992706359e-09
+CERTIFIED: all native nine-row power bounds and fully loaded power ratios transfer to the source decimals within 0.0000011 in power fraction.
+55-port reduced Z: max component discrepancy 4.835572455384553e-09
+55-port sector A : max component discrepancy 4.85139182242929e-09
+55-port sector B : max component discrepancy 4.8562682492933405e-09
+55-port sector C : max component discrepancy 4.923771862507405e-09
+55-port sector D : max component discrepancy 4.615064706546204e-09
+CERTIFIED: all five-element bounds and witnesses transfer to the source decimals (1-degree quadrature of native 0.5-degree data); error < 0.0000006 in power fraction.
+
+ALL STATE-COUNT AND SOURCE CHECKS PASSED.

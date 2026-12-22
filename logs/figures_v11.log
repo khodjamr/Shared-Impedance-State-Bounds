@@ -1,0 +1,10 @@
+Independent re-export of both CSV plots, Mathics3 10.0.1
+Get["StateCountFigures11.m"]
+Figure11SelfTest[]: True
+Head[Figure11[]]: Graphics
+Head[LossFigure11[]]: Graphics
+ExportFigures11[separate output directory]: two vector PDFs produced
+Byte-for-byte agreement with figures/output and manuscript/figures:
+1832c17154e378124ed86bfd9a13416106703a043e73b92ad1a484071f8498a3  fig1_binary_cover.pdf
+03734de6984d6a80afec6c7f7b470e5d2a492e89986b204df0461f32f8cf216d  fig2_loss_bounds.pdf
+The commands corresponding to the notebook were evaluated in Mathics, not in a licensed Mathematica 9 front end.

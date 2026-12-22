@@ -1,0 +1,5 @@
+task,reference,uniform_ohm,first_snapshot_cut,second_snapshot_cut,first_exclusions,second_exclusions,one_loss_lower_dB,one_loss_upper_dB
+EF,accepted,31.009,0.034310,0.014660,13,8,4.64,4.65
+EF,incident,32.278,0.019856,0.007495,10,7,6.88,6.91
+GH,accepted,20.932,0.130920,0.114850,12,5,3.97,4.03
+GH,incident,20.148,0.069215,0.059880,13,5,6.69,6.77

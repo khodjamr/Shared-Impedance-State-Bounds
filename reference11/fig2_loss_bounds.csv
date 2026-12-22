@@ -1,0 +1,5 @@
+task,power_reference,binary_loss_lower_dB,binary_loss_upper_dB,ternary_feasible_upper_dB
+EF,accepted,1.57,1.66,0.86
+EF,incident,1.73,1.87,0.88
+GH,accepted,1.08,1.18,0.79
+GH,incident,1.12,1.24,0.79

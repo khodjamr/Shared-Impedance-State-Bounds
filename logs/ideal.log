@@ -1,0 +1,9 @@
+sector 0 word (2, 0, 0, 0) : 0.4061018 < h < 0.4061020
+sector 90 word (-1, 2, 2, -1) : 0.3065729 < h < 0.3065732
+sector 90 word (0, 2, 0, 0) : 0.2507468 < h < 0.2507471
+binary with a level <= -1/2, sector 0 deg : upper < -0.0270
+binary with both levels >= -1/2, sector 90 deg : upper < -0.0239
+one state, sector 90 deg : upper < -0.0244
+one state, sector 0 deg : upper < -0.2999
+Optional pre-merge certificate: h_90 > 0.30658; |change in h_90| < 0.0055.
+PASS: exactly 2 at (0.18,0.18), exactly 3 on the stated higher-power rectangle.

@@ -1,0 +1,197 @@
+RUN Code_Ghala_10 test_symbolic_bounds.py
+PASS: 48 deterministic passive lossy cases; port bound hierarchy, equality case, compound determinant, accepted-power balance and finite merging bound.
+RUN Code_Ghala_10 check_decision_scores.py
+CD : best binary normalized margin <= 0.9973170731707317 ; three-state feasible margin >= 1.0176629681823415
+EF : best binary normalized margin <= 0.9487320512820513 ; three-state feasible margin >= 1.021490955209533
+PASS: both comparisons use source-data margins and exact rational arithmetic.
+RUN coherent_v7 numerics/audit_outputs.py reference
+PASS: CSV endpoints, witnesses, powers, curves, working-alphabet samples, all 442 decisions, target perturbations and four state-count tables agree.
+RUN coherent_v7 numerics/replay.py reference
+PASS: 25 complete continuous-alphabet exclusion trees; 54071 boxes checked with Python integers.
+RUN external run_all.py
+
+VERIFY: self_check.py
+PASS: exact Bernstein evaluation vs direct port solves on all nine chart orientations; direct compressed determinant vs exterior-power test.
+
+VERIFY: verify_55.py
+55-port array, sector integration at 1 degree spacing
+sector A witness percent 1.1315797875646214
+sector B witness percent 0.33973142668112066
+sector C witness percent 0.166956726781904
+sector D witness percent 0.06747478663881325
+Single published port row 55: A requires x outside [-150,80] ohms, B requires x strictly inside. One common state is impossible; two uniform witnesses meet the two floors.
+ chart (0, 0) [1, 0] 0
+ chart (0, 1) [8, 5] 6
+ chart (0, 2) [0, 1] 0
+ chart (1, 1) [4, 0] 2
+ chart (1, 2) [3, 3] 3
+ chart (2, 2) [0, 1] 0
+CERTIFIED K_C=K_D=2, K_shared=3: four-row upper bounds, excluding C or D respectively on [16, 10] leaves (grid step 1 deg).
+55-port array, sector integration at 2 degree spacing
+sector A witness percent 1.1318055674018903
+sector B witness percent 0.3397916978148945
+sector C witness percent 0.1669665193416485
+sector D witness percent 0.06745406816954128
+Single published port row 55: A requires x outside [-150,80] ohms, B requires x strictly inside. One common state is impossible; two uniform witnesses meet the two floors.
+ chart (0, 0) [1, 0] 0
+ chart (0, 1) [8, 5] 6
+ chart (0, 2) [0, 1] 0
+ chart (1, 1) [4, 0] 2
+ chart (1, 2) [3, 3] 3
+ chart (2, 2) [0, 1] 0
+CERTIFIED K_C=K_D=2, K_shared=3: four-row upper bounds, excluding C or D respectively on [16, 10] leaves (grid step 2 deg).
+
+VERIFY: verify_port_bound.py
+One-row tests: all real reactances pass all twenty separate necessary tests at 7.8% / 3.4%.
+Building nine-row restriction omitting CST port 11
+Building nine-row restriction omitting CST port 7
+ chart (0, 0) exclusions (A,B) [1, 0] depth 0
+ chart (0, 1) exclusions (A,B) [22, 0] depth 6
+ chart (0, 2) exclusions (A,B) [22, 0] depth 6
+ chart (1, 1) exclusions (A,B) [17, 6] depth 6
+ chart (1, 2) exclusions (A,B) [15, 1] depth 6
+ chart (2, 2) exclusions (A,B) [16, 0] depth 6
+CERTIFIED: even the nine-row Rayleigh upper bounds exclude a common binary alphabet at ['389/5000', '339/10000'] ; leaves [93, 7]
+
+VERIFY: verify_certificate.py all
+Starting native
+ witness percent: 8.00982539883788 ; exact integer Rayleigh ratio exceeds 781/10000
+ witness percent: 3.473179247712413 ; exact integer Rayleigh ratio exceeds 341/10000
+ uniform exclusions, mode A [1, 3, 3]
+ uniform exclusions, mode B [1, 3, 3]
+ chart pair | certified leaves excluding A or B | max binary-tree depth
+  (0, 0) [1, 0] 0
+  (0, 1) [22, 0] 6
+  (0, 2) [22, 0] 6
+  (1, 1) [16, 8] 6
+  (1, 2) [17, 0] 6
+  (2, 2) [30, 1] 6
+CERTIFIED native binary exclusion at ['37/500', '4/125'] total leaves [108, 9] and three-state witness at .078/.034.
+Starting four_degree
+ witness percent: 7.98803140559284 ; exact integer Rayleigh ratio exceeds 781/10000
+ witness percent: 3.468729214077684 ; exact integer Rayleigh ratio exceeds 341/10000
+ uniform exclusions, mode A [1, 3, 3]
+ uniform exclusions, mode B [1, 3, 3]
+ chart pair | certified leaves excluding A or B | max binary-tree depth
+  (0, 0) [1, 0] 0
+  (0, 1) [22, 0] 6
+  (0, 2) [22, 0] 6
+  (1, 1) [16, 8] 6
+  (1, 2) [17, 0] 6
+  (2, 2) [30, 1] 6
+CERTIFIED four_degree binary exclusion at ['37/500', '4/125'] total leaves [108, 9] and three-state witness at .078/.034.
+Starting header_scaled
+ witness percent: 8.575478116129194 ; exact integer Rayleigh ratio exceeds 781/10000
+ witness percent: 3.7227171952316387 ; exact integer Rayleigh ratio exceeds 341/10000
+ uniform exclusions, mode A [1, 3, 3]
+ uniform exclusions, mode B [1, 3, 3]
+ chart pair | certified leaves excluding A or B | max binary-tree depth
+  (0, 0) [1, 0] 0
+  (0, 1) [22, 0] 6
+  (0, 2) [22, 0] 6
+  (1, 1) [18, 9] 8
+  (1, 2) [17, 0] 6
+  (2, 2) [30, 1] 6
+CERTIFIED header_scaled binary exclusion at ['77/1000', '67/2000'] total leaves [110, 10] and three-state witness at .078/.034.
+
+VERIFY: verify_55_source.py
+All twelve supplied files match the upstream Git blobs.
+Z maximum component discrepancy (ohms): 4.959923750068872e-09
+Sector A maximum component discrepancy (ohms): 4.989458573372098e-09
+Sector B maximum component discrepancy (ohms): 4.925569992706359e-09
+CERTIFIED: all native nine-row power bounds and fully loaded power ratios transfer to the source decimals within 0.0000011 in power fraction.
+55-port reduced Z: max component discrepancy 4.835572455384553e-09
+55-port sector A : max component discrepancy 4.85139182242929e-09
+55-port sector B : max component discrepancy 4.8562682492933405e-09
+55-port sector C : max component discrepancy 4.923771862507405e-09
+55-port sector D : max component discrepancy 4.615064706546204e-09
+CERTIFIED: all five-element bounds and witnesses transfer to the source decimals (1-degree quadrature of native 0.5-degree data); error < 0.0000006 in power fraction.
+
+ALL STATE-COUNT AND SOURCE CHECKS PASSED.
+RUN examples Sector_Power_Proof_Check.py
+sector 0 word (2, 0, 0, 0) : 0.4061018 < h < 0.4061020
+sector 90 word (-1, 2, 2, -1) : 0.3065729 < h < 0.3065732
+sector 90 word (0, 2, 0, 0) : 0.2507468 < h < 0.2507471
+binary with a level <= -1/2, sector 0 deg : upper < -0.0270
+binary with both levels >= -1/2, sector 90 deg : upper < -0.0239
+one state, sector 90 deg : upper < -0.0244
+one state, sector 0 deg : upper < -0.2999
+Optional pre-merge certificate: h_90 > 0.30658; |change in h_90| < 0.0055.
+PASS: exactly 2 at (0.18,0.18), exactly 3 on the stated higher-power rectangle.
+RUN examples Independent_Antenna_Proof.py --full-sphere
+Integrating sector A
+  L00: [-2.19557728, -2.190176289] det(L): [864.6155623, 867.540232]
+  port y Q coefficients: [-1.322560223, -1.291972323] [5131.317059, 5149.488085] [-1472.246828, -1452.865099] [97336.52383, 99467.87996]
+    Q at corner 0 -650 [486496.214, 506990.6951]
+    Q at corner 0 60 [4366.913073, 7518.457946]
+    Q at corner 400 -650 [2327893.628, 2359590.131]
+    Q at corner 400 60 [1845764.328, 1860117.894]
+  uniform load: r coefficient [-1158.516943, -1157.181956] ; s discriminant at r=0 [-294255.2041, -290950.6059]
+  witness sector / accepted power: [0.5313748302, 0.5326901336]
+Integrating sector B
+  L00: [-13.39992709, -13.39639076] det(L): [1551.302146, 1556.936005]
+  port x Q coefficients: [127.0532932, 127.1886945] [7289.857209, 7336.867716] [-4178.399058, -4138.598977] [-193994.8116, -189251.7588]
+    r=400, scaled minimum over s: [1.169740795e+10, 1.173260055e+10]
+    sign tests for s: [11362.81834, 15292.03485] [-193994.8116, -189251.7588] [12873.08994, 20131.46283]
+  port y Q coefficients: [27.81616417, 27.9962037] [-4514.342364, -4465.019431] [16355.48402, 16394.15532] [628558, 633298.9424]
+    r=400, scaled minimum over s: [95497215.84, 104984874.8]
+    sign tests for s: [172853478.5, 183721858.4] [-96012702.93, -94512897.13] [2672926.822, 3705867.106]
+  witness sector / accepted power: [0.3513358495, 0.352677839]
+Integrating the whole sphere for the normalization check.
+  radiation resistance 0 0 ([73.07894744, 73.07914542], [0, 0])
+  radiation resistance 0 1 ([-12.52343227, -12.52339503], [-2.000008937e-06, 2.000008937e-06])
+  radiation resistance 0 2 ([-12.52343227, -12.52339503], [-2.000008937e-06, 2.000008937e-06])
+  radiation resistance 1 2 ([-24.62454254, -24.62447318], [-2.000009042e-06, 2.000009042e-06])
+PASS: minimum separate counts 2,2; minimum shared count 3.
+RUN Code_Ghala_10 make_release_data.py /tmp/shared_states_agza890d/release
+PASS: six exact witness quotients, 26 disjoint terminal boxes, six complete charts.
+RUN coherent_v7 numerics/run_v7.py /tmp/shared_states_agza890d/new_v7
+ellipse_d0.04_g0.60 threshold 0.12165 0.12168 boxes 3437 row 0.0423895
+ellipse_d0.04_g0.015 threshold 0.00348 0.00351 boxes 547 row 0.0011557
+ellipse_d0.04_g0.03 threshold 0.00698 0.00701 boxes 863 row 0.0023095
+ellipse_d0.04_g0.06 threshold 0.01394 0.01397 boxes 1537 row 0.0046103
+ellipse_d0.04_g0.12 threshold 0.02766 0.02769 boxes 2007 row 0.0091769
+ring_d0_g0 threshold 0.0 0.0 boxes 0 row 0.1062551
+ring_d0_g0.30 threshold 0.07326 0.07329 boxes 1407 row 0.0242287
+ring_d0_g0.60 threshold 0.13224 0.13227 boxes 2971 row 0.0453109
+ring_d0_g0.90 threshold 0.17583 0.17586 boxes 3963 row 0.0624179
+ring_d0_g0.015 threshold 0.00386 0.00389 boxes 587 row 0.0012515
+ring_d0_g0.03 threshold 0.00773 0.00776 boxes 1183 row 0.0025012
+ring_d0_g0.06 threshold 0.01542 0.01545 boxes 1819 row 0.0049933
+ring_d0_g0.12 threshold 0.03057 0.0306 boxes 3061 row 0.0099369
+ring_d0.04_g0 threshold 0.0 0.0 boxes 0 row 0.1082748
+ring_d0.04_g0.30 threshold 0.07199 0.07202 boxes 1847 row 0.0240549
+ring_d0.04_g0.60 threshold 0.12975 0.12978 boxes 3717 row 0.0450612
+ring_d0.04_g0.90 threshold 0.17245 0.17248 boxes 3209 row 0.0621604
+ring_d0.08_g0 threshold 0.0 0.0 boxes 0 row 0.1112218
+ring_d0.08_g0.30 threshold 0.06967 0.0697 boxes 2801 row 0.0231293
+ring_d0.08_g0.60 threshold 0.12573 0.12576 boxes 1395 row 0.0435517
+ring_d0.08_g0.90 threshold 0.16748 0.16751 boxes 3627 row 0.0603693
+ring_d0.08_g0.015 threshold 0.00369 0.00372 boxes 823 row 0.0011891
+ring_d0.08_g0.03 threshold 0.00739 0.00742 boxes 567 row 0.0023769
+ring_d0.08_g0.06 threshold 0.01473 0.01476 boxes 1809 row 0.0047467
+ring_d0.08_g0.12 threshold 0.02915 0.02918 boxes 2001 row 0.0094539
+ring_d0.12_g0 threshold 0.0 0.0 boxes 0 row 0.1129288
+ring_d0.12_g0.30 threshold 0.06644 0.06647 boxes 2459 row 0.0217566
+ring_d0.12_g0.60 threshold 0.12024 0.12027 boxes 2831 row 0.0408959
+ring_d0.12_g0.90 threshold 0.1608 0.16083 boxes 3603 row 0.0570662
+Certifying circle8
+circle8 strict tolerance 0.0199553 sector witnesses [np.float64(0.2838153570130406), np.float64(0.27495733845809234)]
+Certifying ellipse12
+ellipse12 strict tolerance 0.0268172 sector witnesses [np.float64(0.37948888781150775), np.float64(0.25645891148406236)]
+Certifying ellipse16
+ellipse16 strict tolerance 0.0336669 sector witnesses [np.float64(0.2602210606660078), np.float64(0.26442375754541475)]
+Certifying ellipse32
+ellipse32 strict tolerance 0.0253234 sector witnesses [np.float64(0.3654517694034105), np.float64(0.2656346524008875)]
+Certifying ellipse64
+ellipse64 strict tolerance 0.0176998 sector witnesses [np.float64(0.3209669621419753), np.float64(0.28848934198987053)]
+K 2 common-count range [0.0176998, 0.0176998]
+K 4 common-count range [0.0089465, 0.0081671]
+K 8 common-count range [0.0027596, 0.0025737]
+K 16 common-count range [0.0009014, 0.0008559]
+Completed in 150.2 seconds
+RUN coherent_v7 numerics/audit_outputs.py /tmp/shared_states_agza890d/new_v7
+PASS: CSV endpoints, witnesses, powers, curves, working-alphabet samples, all 442 decisions, target perturbations and four state-count tables agree.
+RUN coherent_v7 numerics/replay.py /tmp/shared_states_agza890d/new_v7
+PASS: 25 complete continuous-alphabet exclusion trees; 54071 boxes checked with Python integers.
+PASS: selected v10 checks and byte-identical regenerated figure/witness CSVs.

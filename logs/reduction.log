@@ -1,0 +1,15 @@
+source checks: max network Pacc discrepancy (W), relative full-sphere P_rad shortfall range: 3.18349819283803e-08 0.01057242421412341 0.11733606072601166
+Z resistance eigmin: 1.0353204630355481
+native A witness by independent power-wave solve 0.08009825371109143
+native B witness by independent power-wave solve 0.03473179212250687
+native sector matrices constructed
+header_scaled A witness by independent power-wave solve 0.08575478019701566
+header_scaled B witness by independent power-wave solve 0.0372271715137853
+header_scaled sector matrices constructed
+four_degree A witness by independent power-wave solve 0.07988031369497105
+four_degree B witness by independent power-wave solve 0.03468729209069747
+four_degree sector matrices constructed
+55-port array, reduced resistance min, D trace: 1.6018070996531095 318.4172399576567
+step 1 witness power fractions (power-wave solve): [np.float64(0.0113157980547945), np.float64(0.003397314630120388), np.float64(0.0016695675759063864), np.float64(0.0006747478581477753)]
+step 2 witness power fractions (power-wave solve): [np.float64(0.011318056803955676), np.float64(0.0033979170667827515), np.float64(0.0016696652648968645), np.float64(0.0006745406744467231)]
+PASS: both source reductions byte-identical.

@@ -1,0 +1,62 @@
+[
+  {
+    "path": "simulation_data/all_ports_active/singledriven/MWS-run-0001.s11p",
+    "sha": "770afd183a227f1181b56e68e07a629c4af262e3",
+    "size": 457662
+  },
+  {
+    "path": "simulation_data/all_ports_active/singledriven/farfield/farfield_source_(f=5)_[10].ffs",
+    "sha": "e3f2b2788550ee5ee36e282fb3f47dc8ac94f8e5",
+    "size": 1416983
+  },
+  {
+    "path": "simulation_data/all_ports_active/singledriven/farfield/farfield_source_(f=5)_[11].ffs",
+    "sha": "d27d0712caae62a093a3af67718a49f554c78ecb",
+    "size": 1416983
+  },
+  {
+    "path": "simulation_data/all_ports_active/singledriven/farfield/farfield_source_(f=5)_[1].ffs",
+    "sha": "323d067f28731d1fdb864fb47052b68402ea45da",
+    "size": 1416983
+  },
+  {
+    "path": "simulation_data/all_ports_active/singledriven/farfield/farfield_source_(f=5)_[2].ffs",
+    "sha": "b0b125dff80cc16df82bc941ddb5ccb491996f8b",
+    "size": 1416983
+  },
+  {
+    "path": "simulation_data/all_ports_active/singledriven/farfield/farfield_source_(f=5)_[3].ffs",
+    "sha": "a05b4a992777c7689ab5e444c6cb8a449795694d",
+    "size": 1416983
+  },
+  {
+    "path": "simulation_data/all_ports_active/singledriven/farfield/farfield_source_(f=5)_[4].ffs",
+    "sha": "f05a093f005a613be6c646fb0ac0d55345271a95",
+    "size": 1416983
+  },
+  {
+    "path": "simulation_data/all_ports_active/singledriven/farfield/farfield_source_(f=5)_[5].ffs",
+    "sha": "2e05bf93b3a46bcb8e7c74b880ad69e315e8f6c8",
+    "size": 1416983
+  },
+  {
+    "path": "simulation_data/all_ports_active/singledriven/farfield/farfield_source_(f=5)_[6].ffs",
+    "sha": "91940fdedb43e7121f61ce8adee7ee2470da1041",
+    "size": 1416983
+  },
+  {
+    "path": "simulation_data/all_ports_active/singledriven/farfield/farfield_source_(f=5)_[7].ffs",
+    "sha": "d7879443f35c36a40ac6b36bd319b6ce36f5203e",
+    "size": 1416983
+  },
+  {
+    "path": "simulation_data/all_ports_active/singledriven/farfield/farfield_source_(f=5)_[8].ffs",
+    "sha": "a27bc27b7150e646289a5d72f828fa7be4bb7eb6",
+    "size": 1416983
+  },
+  {
+    "path": "simulation_data/all_ports_active/singledriven/farfield/farfield_source_(f=5)_[9].ffs",
+    "sha": "68944181aeac456d0275579002e3ee0c63e03b91",
+    "size": 1416983
+  }
+]

@@ -1,0 +1,3 @@
+CD : best binary normalized margin <= 0.9973170731707317 ; three-state feasible margin >= 1.0176629681823415
+EF : best binary normalized margin <= 0.9487320512820513 ; three-state feasible margin >= 1.021490955209533
+PASS: both comparisons use source-data margins and exact rational arithmetic.

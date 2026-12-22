@@ -1,0 +1,13 @@
+Notebook[{
+ Cell["Shared impedance states: manuscript figures", "Title"],
+ Cell["Evaluate the cells in order. The figures read the CSV files in ../reference; no field solve is required. Change font sizes, line widths or colors in TelemetryFigures7.m, then evaluate these cells again.", "Text"],
+ Cell[BoxData[RowBox[{"Get","[",RowBox[{"FileNameJoin","[",RowBox[{"{",RowBox[{RowBox[{"NotebookDirectory","[","]"}],",","\"TelemetryFigures7.m\""}],"}"}],"]"}],"]"}]],"Input"],
+ Cell["Figure 1: telemetry targets and shared-state witness", "Section"],
+ Cell[BoxData[RowBox[{"Figure7","[","1","]"}]],"Input"],
+ Cell["Figure 2: which alphabets work for each mode", "Section"],
+ Cell[BoxData[RowBox[{"Figure7","[","2","]"}]],"Input"],
+ Cell["Figure 3: predicted and certified field thresholds", "Section"],
+ Cell[BoxData[RowBox[{"Figure7","[","3","]"}]],"Input"],
+ Cell["Write all three vector PDFs to figures/output", "Section"],
+ Cell[BoxData[RowBox[{"ExportFigures7","[","]"}]],"Input"]
+},WindowTitle->"Version 7: telemetry figures",StyleDefinitions->"Default.nb"]

@@ -1,0 +1,10 @@
+Notebook[{
+Cell["Shared impedance states: version 11 manuscript figures","Title"],
+Cell["Evaluate the input cells from top to bottom. This notebook uses only the two supplied CSVs. To change colors or type sizes, edit the style controls in the .m file and reevaluate the first cell.","Text"],
+Cell[BoxData[RowBox[{"Get","[",RowBox[{"FileNameJoin","[",RowBox[{"{",RowBox[{RowBox[{"NotebookDirectory","[","]"}],",","\"StateCountFigures11.m\""}],"}"}],"]"}],"]"}]],"Input"],
+Cell[BoxData[RowBox[{"Figure11SelfTest","[","]"}]],"Input"],
+Cell[BoxData[RowBox[{"Figure11","[","]"}]],"Input"],
+Cell[BoxData[RowBox[{"LossFigure11","[","]"}]],"Input"],
+Cell[BoxData[RowBox[{"ExportFigures11","[","]"}]],"Input"]
+},WindowTitle->"State-count certificate: figures",StyleDefinitions->"Default.nb"]
+

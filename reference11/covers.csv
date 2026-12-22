@@ -1,0 +1,6 @@
+task,reference,first_exclusions,second_exclusions,max_depth,individual_first_exclusions
+EF,accepted,127,17,12,0
+EF,incident,143,33,14,0
+GH,accepted,122,1,6,124
+GH,incident,134,0,8,134
+E,incident,122,0,,122

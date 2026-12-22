@@ -1,0 +1,44 @@
+ellipse_d0.04_g0.60 threshold 0.12165 0.12168 boxes 3437 row 0.0423895
+ellipse_d0.04_g0.015 threshold 0.00348 0.00351 boxes 547 row 0.0011557
+ellipse_d0.04_g0.03 threshold 0.00698 0.00701 boxes 863 row 0.0023095
+ellipse_d0.04_g0.06 threshold 0.01394 0.01397 boxes 1537 row 0.0046103
+ellipse_d0.04_g0.12 threshold 0.02766 0.02769 boxes 2007 row 0.0091769
+ring_d0_g0 threshold 0.0 0.0 boxes 0 row 0.1062551
+ring_d0_g0.30 threshold 0.07326 0.07329 boxes 1407 row 0.0242287
+ring_d0_g0.60 threshold 0.13224 0.13227 boxes 2971 row 0.0453109
+ring_d0_g0.90 threshold 0.17583 0.17586 boxes 3963 row 0.0624179
+ring_d0_g0.015 threshold 0.00386 0.00389 boxes 587 row 0.0012515
+ring_d0_g0.03 threshold 0.00773 0.00776 boxes 1183 row 0.0025012
+ring_d0_g0.06 threshold 0.01542 0.01545 boxes 1819 row 0.0049933
+ring_d0_g0.12 threshold 0.03057 0.0306 boxes 3061 row 0.0099369
+ring_d0.04_g0 threshold 0.0 0.0 boxes 0 row 0.1082748
+ring_d0.04_g0.30 threshold 0.07199 0.07202 boxes 1847 row 0.0240549
+ring_d0.04_g0.60 threshold 0.12975 0.12978 boxes 3717 row 0.0450612
+ring_d0.04_g0.90 threshold 0.17245 0.17248 boxes 3209 row 0.0621604
+ring_d0.08_g0 threshold 0.0 0.0 boxes 0 row 0.1112218
+ring_d0.08_g0.30 threshold 0.06967 0.0697 boxes 2801 row 0.0231293
+ring_d0.08_g0.60 threshold 0.12573 0.12576 boxes 1395 row 0.0435517
+ring_d0.08_g0.90 threshold 0.16748 0.16751 boxes 3627 row 0.0603693
+ring_d0.08_g0.015 threshold 0.00369 0.00372 boxes 823 row 0.0011891
+ring_d0.08_g0.03 threshold 0.00739 0.00742 boxes 567 row 0.0023769
+ring_d0.08_g0.06 threshold 0.01473 0.01476 boxes 1809 row 0.0047467
+ring_d0.08_g0.12 threshold 0.02915 0.02918 boxes 2001 row 0.0094539
+ring_d0.12_g0 threshold 0.0 0.0 boxes 0 row 0.1129288
+ring_d0.12_g0.30 threshold 0.06644 0.06647 boxes 2459 row 0.0217566
+ring_d0.12_g0.60 threshold 0.12024 0.12027 boxes 2831 row 0.0408959
+ring_d0.12_g0.90 threshold 0.1608 0.16083 boxes 3603 row 0.0570662
+Certifying circle8
+circle8 strict tolerance 0.0199553 sector witnesses [np.float64(0.2838153570130406), np.float64(0.27495733845809234)]
+Certifying ellipse12
+ellipse12 strict tolerance 0.0268172 sector witnesses [np.float64(0.37948888781150775), np.float64(0.25645891148406236)]
+Certifying ellipse16
+ellipse16 strict tolerance 0.0336669 sector witnesses [np.float64(0.2602210606660078), np.float64(0.26442375754541475)]
+Certifying ellipse32
+ellipse32 strict tolerance 0.0253234 sector witnesses [np.float64(0.3654517694034105), np.float64(0.2656346524008875)]
+Certifying ellipse64
+ellipse64 strict tolerance 0.0176998 sector witnesses [np.float64(0.3209669621419753), np.float64(0.28848934198987053)]
+K 2 common-count range [0.0176998, 0.0176998]
+K 4 common-count range [0.0089465, 0.0081671]
+K 8 common-count range [0.0027596, 0.0025737]
+K 16 common-count range [0.0009014, 0.0008559]
+Completed in 160.3 seconds

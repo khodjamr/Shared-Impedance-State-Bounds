@@ -1,0 +1,2 @@
+PASS: CSV endpoints, witnesses, powers, curves, working-alphabet samples, all 442 decisions, target perturbations and four state-count tables agree.
+PASS: 25 complete continuous-alphabet exclusion trees; 54071 boxes checked with Python integers.

@@ -1,0 +1,73 @@
+{
+  "commit": "d7688299930dfdc96039058296db4d16bc413f60",
+  "files": [
+    {
+      "path": "simulation_data/all_ports_active/multidriven/MWS-run-0001.s55p",
+      "sha": "346332362f2194ca45f651a01c746bf4afc497e1",
+      "size": 11329904
+    },
+    {
+      "path": "simulation_data/all_ports_active/multidriven/farfield/farfield_source_(f=5)_[1].ffs",
+      "sha": "154f5cce6099fb7ceeda9ce0d4a878d987e34b06",
+      "size": 22384643
+    },
+    {
+      "path": "simulation_data/all_ports_active/multidriven/farfield/farfield_source_(f=5)_[2].ffs",
+      "sha": "10d21750d061ef62cc9dc8744147433252e34cc0",
+      "size": 22384643
+    },
+    {
+      "path": "simulation_data/all_ports_active/multidriven/farfield/farfield_source_(f=5)_[3].ffs",
+      "sha": "e5ae50d44a7c6d3cf81ed7143ed2b5f810684405",
+      "size": 22384643
+    },
+    {
+      "path": "simulation_data/all_ports_active/multidriven/farfield/farfield_source_(f=5)_[4].ffs",
+      "sha": "e4668d058f6559718b9f8802412968cf85627431",
+      "size": 22384643
+    },
+    {
+      "path": "simulation_data/all_ports_active/multidriven/farfield/farfield_source_(f=5)_[51].ffs",
+      "sha": "89bf095ae9d4eb4a8bc81c4d8586da8dbf0721c7",
+      "size": 22384643
+    },
+    {
+      "path": "simulation_data/all_ports_active/multidriven/farfield/farfield_source_(f=5)_[52].ffs",
+      "sha": "2f770510d4320cef796fcbe9494ef140f6875a76",
+      "size": 22384643
+    },
+    {
+      "path": "simulation_data/all_ports_active/multidriven/farfield/farfield_source_(f=5)_[53].ffs",
+      "sha": "8a7d9113122d5fbe9bd84393075b1632f2dea55f",
+      "size": 22384643
+    },
+    {
+      "path": "simulation_data/all_ports_active/multidriven/farfield/farfield_source_(f=5)_[54].ffs",
+      "sha": "7a01c6053236e098d9a28eb75f5404e6899cfeb9",
+      "size": 22384643
+    },
+    {
+      "path": "simulation_data/all_ports_active/multidriven/farfield/farfield_source_(f=5)_[55].ffs",
+      "sha": "9113a444888cb4b19f4594c1eb510434d04c9a0b",
+      "size": 22384643
+    },
+    {
+      "path": "simulation_data/all_ports_active/multidriven/farfield/farfield_source_(f=5)_[5].ffs",
+      "sha": "b9f8386b75d88d9627b7b85d974e9f36ed310fe6",
+      "size": 22384643
+    }
+  ],
+  "pattern_headers": {
+    "1": "// CST Farfield Source File\n \n// Version:\n3.0 \n\n// Data Type\nFarfield \n\n// #Frequencies\n1 \n\n// Position\n1.755000e-01 0.000000e+00 7.600000e-04 \n\n// zAxis\n0.000000e+00 0.000000e+00 1.000000e+00 \n\n// xAxis\n1.000000e+00 0.000000e+00 0.000000e+00 \n\n// Radiated/Accepted/Stimulated Power , Frequency \n2.628732e-02 \n4.941471e-02 \n5.000000e-01 \n5.000000e+09 \n\n\n// >> Total #phi samples, total #theta samples\n721 361\n\n// >> Phi, Theta, Re(E_Theta), Im(E_Theta), Re(E_Phi), Im(E_Phi): ",
+    "2": "// CST Farfield Source File\n \n// Version:\n3.0 \n\n// Data Type\nFarfield \n\n// #Frequencies\n1 \n\n// Position\n1.755000e-01 0.000000e+00 7.600000e-04 \n\n// zAxis\n0.000000e+00 0.000000e+00 1.000000e+00 \n\n// xAxis\n1.000000e+00 0.000000e+00 0.000000e+00 \n\n// Radiated/Accepted/Stimulated Power , Frequency \n2.610006e-02 \n4.923402e-02 \n5.000000e-01 \n5.000000e+09 \n\n\n// >> Total #phi samples, total #theta samples\n721 361\n\n// >> Phi, Theta, Re(E_Theta), Im(E_Theta), Re(E_Phi), Im(E_Phi): ",
+    "3": "// CST Farfield Source File\n \n// Version:\n3.0 \n\n// Data Type\nFarfield \n\n// #Frequencies\n1 \n\n// Position\n1.755000e-01 0.000000e+00 7.600000e-04 \n\n// zAxis\n0.000000e+00 0.000000e+00 1.000000e+00 \n\n// xAxis\n1.000000e+00 0.000000e+00 0.000000e+00 \n\n// Radiated/Accepted/Stimulated Power , Frequency \n2.613239e-02 \n4.928678e-02 \n5.000000e-01 \n5.000000e+09 \n\n\n// >> Total #phi samples, total #theta samples\n721 361\n\n// >> Phi, Theta, Re(E_Theta), Im(E_Theta), Re(E_Phi), Im(E_Phi): ",
+    "4": "// CST Farfield Source File\n \n// Version:\n3.0 \n\n// Data Type\nFarfield \n\n// #Frequencies\n1 \n\n// Position\n1.755000e-01 0.000000e+00 7.600000e-04 \n\n// zAxis\n0.000000e+00 0.000000e+00 1.000000e+00 \n\n// xAxis\n1.000000e+00 0.000000e+00 0.000000e+00 \n\n// Radiated/Accepted/Stimulated Power , Frequency \n2.613353e-02 \n4.936562e-02 \n5.000000e-01 \n5.000000e+09 \n\n\n// >> Total #phi samples, total #theta samples\n721 361\n\n// >> Phi, Theta, Re(E_Theta), Im(E_Theta), Re(E_Phi), Im(E_Phi): ",
+    "5": "// CST Farfield Source File\n \n// Version:\n3.0 \n\n// Data Type\nFarfield \n\n// #Frequencies\n1 \n\n// Position\n1.755000e-01 0.000000e+00 7.600000e-04 \n\n// zAxis\n0.000000e+00 0.000000e+00 1.000000e+00 \n\n// xAxis\n1.000000e+00 0.000000e+00 0.000000e+00 \n\n// Radiated/Accepted/Stimulated Power , Frequency \n2.629530e-02 \n4.941829e-02 \n5.000000e-01 \n5.000000e+09 \n\n\n// >> Total #phi samples, total #theta samples\n721 361\n\n// >> Phi, Theta, Re(E_Theta), Im(E_Theta), Re(E_Phi), Im(E_Phi): ",
+    "51": "// CST Farfield Source File\n \n// Version:\n3.0 \n\n// Data Type\nFarfield \n\n// #Frequencies\n1 \n\n// Position\n1.755000e-01 0.000000e+00 7.600000e-04 \n\n// zAxis\n0.000000e+00 0.000000e+00 1.000000e+00 \n\n// xAxis\n1.000000e+00 0.000000e+00 0.000000e+00 \n\n// Radiated/Accepted/Stimulated Power , Frequency \n2.460068e-02 \n4.768371e-02 \n5.000000e-01 \n5.000000e+09 \n\n\n// >> Total #phi samples, total #theta samples\n721 361\n\n// >> Phi, Theta, Re(E_Theta), Im(E_Theta), Re(E_Phi), Im(E_Phi): ",
+    "52": "// CST Farfield Source File\n \n// Version:\n3.0 \n\n// Data Type\nFarfield \n\n// #Frequencies\n1 \n\n// Position\n1.755000e-01 0.000000e+00 7.600000e-04 \n\n// zAxis\n0.000000e+00 0.000000e+00 1.000000e+00 \n\n// xAxis\n1.000000e+00 0.000000e+00 0.000000e+00 \n\n// Radiated/Accepted/Stimulated Power , Frequency \n2.430571e-02 \n4.742932e-02 \n5.000000e-01 \n5.000000e+09 \n\n\n// >> Total #phi samples, total #theta samples\n721 361\n\n// >> Phi, Theta, Re(E_Theta), Im(E_Theta), Re(E_Phi), Im(E_Phi): ",
+    "53": "// CST Farfield Source File\n \n// Version:\n3.0 \n\n// Data Type\nFarfield \n\n// #Frequencies\n1 \n\n// Position\n1.755000e-01 0.000000e+00 7.600000e-04 \n\n// zAxis\n0.000000e+00 0.000000e+00 1.000000e+00 \n\n// xAxis\n1.000000e+00 0.000000e+00 0.000000e+00 \n\n// Radiated/Accepted/Stimulated Power , Frequency \n2.432983e-02 \n4.746671e-02 \n5.000000e-01 \n5.000000e+09 \n\n\n// >> Total #phi samples, total #theta samples\n721 361\n\n// >> Phi, Theta, Re(E_Theta), Im(E_Theta), Re(E_Phi), Im(E_Phi): ",
+    "54": "// CST Farfield Source File\n \n// Version:\n3.0 \n\n// Data Type\nFarfield \n\n// #Frequencies\n1 \n\n// Position\n1.755000e-01 0.000000e+00 7.600000e-04 \n\n// zAxis\n0.000000e+00 0.000000e+00 1.000000e+00 \n\n// xAxis\n1.000000e+00 0.000000e+00 0.000000e+00 \n\n// Radiated/Accepted/Stimulated Power , Frequency \n2.436405e-02 \n4.755252e-02 \n5.000000e-01 \n5.000000e+09 \n\n\n// >> Total #phi samples, total #theta samples\n721 361\n\n// >> Phi, Theta, Re(E_Theta), Im(E_Theta), Re(E_Phi), Im(E_Phi): ",
+    "55": "// CST Farfield Source File\n \n// Version:\n3.0 \n\n// Data Type\nFarfield \n\n// #Frequencies\n1 \n\n// Position\n1.755000e-01 0.000000e+00 7.600000e-04 \n\n// zAxis\n0.000000e+00 0.000000e+00 1.000000e+00 \n\n// xAxis\n1.000000e+00 0.000000e+00 0.000000e+00 \n\n// Radiated/Accepted/Stimulated Power , Frequency \n2.435190e-02 \n4.743410e-02 \n5.000000e-01 \n5.000000e+09 \n\n\n// >> Total #phi samples, total #theta samples\n721 361\n\n// >> Phi, Theta, Re(E_Theta), Im(E_Theta), Re(E_Phi), Im(E_Phi): "
+  },
+  "network_header": "! TOUCHSTONE file generated by CST MICROWAVE STUDIO\n! Date and time: Mon Jun  3 19:16:12 2024\n! Project name: bowtieslot_array.cst\n! Parameters = {Le=90; Ls=2; Lu=9; W=60; Wbh=7; Wbl=0.5; ar=0.3; c1=0; c10=0; c11=0; c12=0; c13=0; c14=0; c15=0; c16=0; c17=0; c18=0; c19=0; c2=0; c20=0; c21=0; c22=0; c23=0; c24=0; c25=0; c26=0; c27=0; c28=0; c29=0; c3=0; c30=0; c31=0; c32=0; c33=0; c34=0; c35=0; c36=0; c37=0; c38=0; c39=0; c4=0; c40=0; c41=0; c42=0; c43=0; c44=0; c45=0; c46=0; c47=0; c48=0; c49=0; c5=0; c50=0; c6=0; c7=0; c8=0; c9=0; ct=0.035; d=1.5; h=2.15; lamda=60; msline=2.16; rar=0.5; rvia=0.2; subh=1.52; tap=0.9}\n! Header version: 2024\n! Port assignment regex: !\\s*Touchstone port\\s*([0-9]+)\\s*=\\s*(CST MWS port|CST DES external port|CST DES block port)\\s*(.+)\\s* \\(\\\"(.*)\\\"\\)(\\s*mode\\s*([0-9]+))?.*\n! Touchstone port assignment:\n! Touchstone port 1 = CST MWS port 1 (\"\")\n! Touchstone port 2 = CST MWS port 2 (\"\")\n! Touchstone port 3 = CST MWS port 3 (\"\")\n! Touchstone port 4 = CST MWS port 4 (\"\")\n! Touchstone port 5 = CST MWS port 5 (\"\")\n! Touchstone port 6 = CST MWS port 6 (\"\")\n! Touchstone port 7 = CST MWS port 7 (\"\")\n! Touchstone port 8 = CST MWS port 8 (\"\")\n! Touchstone port 9 = CST MWS port 9 (\"\")\n! Touchstone port 10 = CST MWS port 10 (\"\")\n! Touchstone port 11 = CST MWS port 11 (\"\")\n! Touchstone port 12 = CST MWS port 12 (\"\")\n! Touchstone port 13 = CST MWS port 13 (\"\")\n! Touchstone port 14 = CST MWS port 14 (\"\")\n! Touchstone port 15 = CST MWS port 15 (\"\")\n! Touchstone port 16 = CST MWS port 16 (\"\")\n! Touchstone port 17 = CST MWS port 17 (\"\")\n! Touchstone port 18 = CST MWS port 18 (\"\")\n! Touchstone port 19 = CST MWS port 19 (\"\")\n! Touchstone port 20 = CST MWS port 20 (\"\")\n! Touchstone port 21 = CST MWS port 21 (\"\")\n! Touchstone port 22 = CST MWS port 22 (\"\")\n! Touchstone port 23 = CST MWS port 23 (\"\")\n! Touchstone port 24 = CST MWS port 24 (\"\")\n! Touchstone port 25 = CST MWS port 25 (\"\")\n! Touchstone port 26 = CST MWS port 26 (\"\")\n! Touchstone port 27 = CST MWS port 27 (\"\")\n! Touchstone port 28 = CST MWS port 28 (\"\")\n! Touchstone port 29 = CST MWS port 29 (\"\")\n! Touchstone port 30 = CST MWS port 30 (\"\")\n! Touchstone port 31 = CST MWS port 31 (\"\")\n! Touchstone port 32 = CST MWS port 32 (\"\")\n! Touchstone port 33 = CST MWS port 33 (\"\")\n! Touchstone port 34 = CST MWS port 34 (\"\")\n! Touchstone port 35 = CST MWS port 35 (\"\")\n! Touchstone port 36 = CST MWS port 36 (\"\")\n! Touchstone port 37 = CST MWS port 37 (\"\")\n! Touchstone port 38 = CST MWS port 38 (\"\")\n! Touchstone port 39 = CST MWS port 39 (\"\")\n! Touchstone port 40 = CST MWS port 40 (\"\")\n! Touchstone port 41 = CST MWS port 41 (\"\")\n! Touchstone port 42 = CST MWS port 42 (\"\")\n! Touchstone port 43 = CST MWS port 43 (\"\")\n! Touchstone port 44 = CST MWS port 44 (\"\")\n! Touchstone port 45 = CST MWS port 45 (\"\")\n! Touchstone port 46 = CST MWS port 46 (\"\")\n! Touchstone port 47 = CST MWS port 47 (\"\")\n! Touchstone port 48 = CST MWS port 48 (\"\")\n! Touchstone port 49 = CST MWS port 49 (\"\")\n! Touchstone port 50 = CST MWS port 50 (\"\")\n! Touchstone port 51 = CST MWS port 51 (\"\")\n! Touchstone port 52 = CST MWS port 52 (\"\")\n! Touchstone port 53 = CST MWS port 53 (\"\")\n! Touchstone port 54 = CST MWS port 54 (\"\")\n! Touchstone port 55 = CST MWS port 55 (\"\")\n# GHz S MA R 50"
+}
